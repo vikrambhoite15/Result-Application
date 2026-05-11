@@ -4,15 +4,17 @@ import Entity.Student;
 
 public class StudentRepo {
 	
+	
 	public static Student ram_info() {
 		Student s= new Student();
 		
 		s.id= 101;
 		s.fname= "Ram";
+		
 		s.lname= "Patil";
 		s.mathsObtaioned= 80;
 		s.scienceObtained= 78;
-		s.englishObtained= 60;
+		s.englishObtained= 60;	
 		return s;
 	}
 	public static Student sham_info() {
@@ -51,6 +53,7 @@ public class StudentRepo {
 		Student s1= new Student();
 		s1.id= 105;
 		s1.fname= "Vijay";
+		
 		s1.lname= "Patil";
 		s1.mathsObtaioned= 97;
 		s1.englishObtained= 89;
