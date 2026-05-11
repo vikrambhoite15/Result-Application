@@ -9,7 +9,8 @@ public class StudentService {
 	public void studentDetailsByName(String name) {
 
 		
-		switch (name) {
+		
+		switch (name.toLowerCase()) {
 		
 		case "ram": {
 			
